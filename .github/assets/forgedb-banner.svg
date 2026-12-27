@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="55%" stop-color="#101C33"/>
+      <stop offset="100%" stop-color="#15102D"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFB86B"/>
+      <stop offset="100%" stop-color="#FF6B35"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64D8FF"/>
+      <stop offset="100%" stop-color="#7C8CFF"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#64D8FF" stop-opacity=".30"/>
+      <stop offset="100%" stop-color="#64D8FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dx="0" dy="4"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .38 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <circle cx="1020" cy="85" r="210" fill="url(#glow)">
+    <animate attributeName="r" values="190;220;190" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <g opacity=".18" stroke="#64D8FF" stroke-width="1">
+    <path d="M0 50H1200M0 100H1200M0 150H1200M0 200H1200M0 250H1200"/>
+    <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
+  </g>
+
+  <g transform="translate(58 60)" filter="url(#shadow)">
+    <text x="0" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="#F7FAFF" letter-spacing="-2">
+      ForgeDB
+    </text>
+    <rect x="2" y="94" width="148" height="5" rx="2.5" fill="url(#orange)">
+      <animate attributeName="width" values="148;260;148" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="2" y="138" font-family="Consolas, Monaco, monospace" font-size="18" fill="#B8C7DB">
+      A database engine written in Python
+    </text>
+  </g>
+
+  <g transform="translate(780 66)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#111A2B" stroke="url(#blue)" stroke-width="3">
+      <rect x="115" y="0" width="95" height="58" rx="10">
+        <animate attributeName="stroke-opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0" y="112" width="95" height="58" rx="10"/>
+      <rect x="115" y="112" width="95" height="58" rx="10"/>
+      <rect x="230" y="112" width="95" height="58" rx="10"/>
+    </g>
+    <g stroke="#64D8FF" stroke-width="3" fill="none" opacity=".75">
+      <path d="M162 58V86H47V112"/>
+      <path d="M162 58V112"/>
+      <path d="M162 58V86H278V112"/>
+    </g>
+    <g fill="#DDE8F8" font-family="Consolas, Monaco, monospace" font-size="14" text-anchor="middle">
+      <text x="162" y="34">ROOT</text>
+      <text x="47" y="146">10</text>
+      <text x="162" y="146">24</text>
+      <text x="278" y="146">42</text>
+    </g>
+    <g fill="#64D8FF">
+      <circle cx="47" cy="112" r="5">
+        <animate attributeName="cy" values="112;58;112" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="162" cy="112" r="5">
+        <animate attributeName="cy" values="112;58;112" dur="4s" begin=".5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="278" cy="112" r="5">
+        <animate attributeName="cy" values="112;58;112" dur="4s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <g transform="translate(58 260)">
+    <g fill="#5EE6A8" font-family="Consolas, Monaco, monospace" font-size="13">
+      <text x="0" y="0">01001010</text>
+      <text x="108" y="0" opacity=".7">10010110</text>
+      <text x="216" y="0" opacity=".45">00101101</text>
+    </g>
+  </g>
+</svg>
